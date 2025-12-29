@@ -29,13 +29,14 @@ class MainActivity : AppCompatActivity() {
                 1 -> "HTTP Server"
                 2 -> "Drive"
                 3 -> "PDF Tools"
+                4 -> "SpyCam"
                 else -> "Tab $position"
             }
         }.attach()
     }
 
     class ViewPagerAdapter(activity: AppCompatActivity) : FragmentStateAdapter(activity) {
-        override fun getItemCount(): Int = 4
+        override fun getItemCount(): Int = 5
 
         override fun createFragment(position: Int): Fragment {
             return when (position) {
@@ -43,6 +44,7 @@ class MainActivity : AppCompatActivity() {
                 1 -> ServerFragment()
                 2 -> DriveFragment()
                 3 -> PdfFragment()
+                4 -> SpyCamFragment()
                 else -> CallLogFragment()
             }
         }

@@ -1,15 +1,32 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk.dir, ndk.dir, etc.)
 local.properties
+
+# Android Studio generated files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Proguard generated files
+proguard-project.txt
+proguard-template.cfg
+
+# Android Studio builds
+captures/
+.externalNativeBuild/
+.cxx/
+.navigation/
+
+# Application builds
+app/build/
+.settings/
+.classpath
+.project
+
+# OS specific
+.DS_Store
+Thumbs.db
