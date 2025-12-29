@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.vignesh.mystoutils.app-mergeDebugResources-40:/layout/fragment_call_log.xml",
+        "source": "com.vignesh.mystoutils.app-main-43:/layout/fragment_call_log.xml"
+    },
+    {
+        "merged": "com.vignesh.mystoutils.app-mergeDebugResources-40:/layout/item_file.xml",
+        "source": "com.vignesh.mystoutils.app-main-43:/layout/item_file.xml"
+    },
+    {
+        "merged": "com.vignesh.mystoutils.app-mergeDebugResources-40:/layout/fragment_drive.xml",
+        "source": "com.vignesh.mystoutils.app-main-43:/layout/fragment_drive.xml"
+    },
+    {
+        "merged": "com.vignesh.mystoutils.app-mergeDebugResources-40:/layout/activity_main.xml",
+        "source": "com.vignesh.mystoutils.app-main-43:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.vignesh.mystoutils.app-mergeDebugResources-40:/layout/item_call_log.xml",
+        "source": "com.vignesh.mystoutils.app-main-43:/layout/item_call_log.xml"
+    },
+    {
+        "merged": "com.vignesh.mystoutils.app-mergeDebugResources-40:/layout/fragment_pdf.xml",
+        "source": "com.vignesh.mystoutils.app-main-43:/layout/fragment_pdf.xml"
+    },
+    {
+        "merged": "com.vignesh.mystoutils.app-mergeDebugResources-40:/layout/item_favorite.xml",
+        "source": "com.vignesh.mystoutils.app-main-43:/layout/item_favorite.xml"
+    },
+    {
+        "merged": "com.vignesh.mystoutils.app-mergeDebugResources-40:/layout/fragment_server.xml",
+        "source": "com.vignesh.mystoutils.app-main-43:/layout/fragment_server.xml"
+    }
+]

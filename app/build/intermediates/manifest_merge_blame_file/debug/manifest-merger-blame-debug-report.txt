@@ -1,0 +1,217 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.vignesh.mystoutils"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.READ_CALL_LOG" />
+11-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:5:5-72
+11-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:5:22-69
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:6:5-67
+12-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+13-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:7:5-76
+13-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:7:22-73
+14    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+14-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:8:5-79
+14-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:8:22-76
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+15-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:9:5-77
+15-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:9:22-74
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+16-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:10:5-87
+16-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:10:22-84
+17    <!-- Legacy storage permissions -->
+18    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+18-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:12:5-80
+18-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:12:22-77
+19    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+19-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:13:5-81
+19-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:13:22-78
+20    <!-- Android 11+ storage permission -->
+21    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+21-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:15:5-82
+21-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:15:22-79
+22    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+22-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:16:5-95
+22-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:16:22-92
+23
+24    <permission
+24-->[androidx.core:core:1.12.0] /Users/vignrk/.gradle/caches/8.9/transforms/48bf16037714990cc24c67d57814b82f/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+25        android:name="com.vignesh.mystoutils.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+25-->[androidx.core:core:1.12.0] /Users/vignrk/.gradle/caches/8.9/transforms/48bf16037714990cc24c67d57814b82f/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+26        android:protectionLevel="signature" />
+26-->[androidx.core:core:1.12.0] /Users/vignrk/.gradle/caches/8.9/transforms/48bf16037714990cc24c67d57814b82f/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+27
+28    <uses-permission android:name="com.vignesh.mystoutils.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+28-->[androidx.core:core:1.12.0] /Users/vignrk/.gradle/caches/8.9/transforms/48bf16037714990cc24c67d57814b82f/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+28-->[androidx.core:core:1.12.0] /Users/vignrk/.gradle/caches/8.9/transforms/48bf16037714990cc24c67d57814b82f/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+29
+30    <application
+30-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:18:5-45:19
+31        android:allowBackup="true"
+31-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:19:9-35
+32        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+32-->[androidx.core:core:1.12.0] /Users/vignrk/.gradle/caches/8.9/transforms/48bf16037714990cc24c67d57814b82f/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+33        android:dataExtractionRules="@xml/data_extraction_rules"
+33-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:20:9-65
+34        android:debuggable="true"
+35        android:extractNativeLibs="false"
+36        android:fullBackupContent="@xml/backup_rules"
+36-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:21:9-54
+37        android:icon="@mipmap/ic_launcher"
+37-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:22:9-43
+38        android:label="Mysto Utils"
+38-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:23:9-36
+39        android:requestLegacyExternalStorage="true"
+39-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:24:9-52
+40        android:roundIcon="@mipmap/ic_launcher_round"
+40-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:25:9-54
+41        android:supportsRtl="true"
+41-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:26:9-35
+42        android:testOnly="true"
+43        android:theme="@style/Theme.MystoUtils" >
+43-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:27:9-48
+44        <activity
+44-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:30:9-38:20
+45            android:name="com.vignesh.mystoutils.MainActivity"
+45-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:31:13-41
+46            android:exported="true"
+46-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:32:13-36
+47            android:theme="@style/Theme.MystoUtils" >
+47-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:33:13-52
+48            <intent-filter>
+48-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:34:13-37:29
+49                <action android:name="android.intent.action.MAIN" />
+49-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:35:17-69
+49-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:35:25-66
+50
+51                <category android:name="android.intent.category.LAUNCHER" />
+51-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:36:17-77
+51-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:36:27-74
+52            </intent-filter>
+53        </activity>
+54
+55        <service
+55-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:40:9-43:40
+56            android:name="com.vignesh.mystoutils.ServerService"
+56-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:41:13-42
+57            android:exported="false"
+57-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:43:13-37
+58            android:foregroundServiceType="dataSync" />
+58-->/Users/vignrk/Desktop/scripts/mysto-utils/app/src/main/AndroidManifest.xml:42:13-53
+59
+60        <activity
+60-->[com.google.android.gms:play-services-auth:20.7.0] /Users/vignrk/.gradle/caches/8.9/transforms/3058f1e41675dff18b4df1df62afc545/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:23:9-27:75
+61            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+61-->[com.google.android.gms:play-services-auth:20.7.0] /Users/vignrk/.gradle/caches/8.9/transforms/3058f1e41675dff18b4df1df62afc545/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:24:13-93
+62            android:excludeFromRecents="true"
+62-->[com.google.android.gms:play-services-auth:20.7.0] /Users/vignrk/.gradle/caches/8.9/transforms/3058f1e41675dff18b4df1df62afc545/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:25:13-46
+63            android:exported="false"
+63-->[com.google.android.gms:play-services-auth:20.7.0] /Users/vignrk/.gradle/caches/8.9/transforms/3058f1e41675dff18b4df1df62afc545/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:26:13-37
+64            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+64-->[com.google.android.gms:play-services-auth:20.7.0] /Users/vignrk/.gradle/caches/8.9/transforms/3058f1e41675dff18b4df1df62afc545/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:27:13-72
+65        <!--
+66            Service handling Google Sign-In user revocation. For apps that do not integrate with
+67            Google Sign-In, this service will never be started.
+68        -->
+69        <service
+69-->[com.google.android.gms:play-services-auth:20.7.0] /Users/vignrk/.gradle/caches/8.9/transforms/3058f1e41675dff18b4df1df62afc545/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:33:9-37:51
+70            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+70-->[com.google.android.gms:play-services-auth:20.7.0] /Users/vignrk/.gradle/caches/8.9/transforms/3058f1e41675dff18b4df1df62afc545/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:34:13-89
+71            android:exported="true"
+71-->[com.google.android.gms:play-services-auth:20.7.0] /Users/vignrk/.gradle/caches/8.9/transforms/3058f1e41675dff18b4df1df62afc545/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:35:13-36
+72            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+72-->[com.google.android.gms:play-services-auth:20.7.0] /Users/vignrk/.gradle/caches/8.9/transforms/3058f1e41675dff18b4df1df62afc545/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:36:13-107
+73            android:visibleToInstantApps="true" />
+73-->[com.google.android.gms:play-services-auth:20.7.0] /Users/vignrk/.gradle/caches/8.9/transforms/3058f1e41675dff18b4df1df62afc545/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:37:13-48
+74
+75        <activity
+75-->[com.google.android.gms:play-services-base:18.0.1] /Users/vignrk/.gradle/caches/8.9/transforms/06ee17ed2e761e45e176cf15d875a7cb/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:20:9-22:45
+76            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+76-->[com.google.android.gms:play-services-base:18.0.1] /Users/vignrk/.gradle/caches/8.9/transforms/06ee17ed2e761e45e176cf15d875a7cb/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:20:19-85
+77            android:exported="false"
+77-->[com.google.android.gms:play-services-base:18.0.1] /Users/vignrk/.gradle/caches/8.9/transforms/06ee17ed2e761e45e176cf15d875a7cb/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:22:19-43
+78            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+78-->[com.google.android.gms:play-services-base:18.0.1] /Users/vignrk/.gradle/caches/8.9/transforms/06ee17ed2e761e45e176cf15d875a7cb/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:21:19-78
+79
+80        <meta-data
+80-->[com.google.android.gms:play-services-basement:18.2.0] /Users/vignrk/.gradle/caches/8.9/transforms/7ecd11e301eadffc2fd249e40833d77e/transformed/jetified-play-services-basement-18.2.0/AndroidManifest.xml:21:9-23:69
+81            android:name="com.google.android.gms.version"
+81-->[com.google.android.gms:play-services-basement:18.2.0] /Users/vignrk/.gradle/caches/8.9/transforms/7ecd11e301eadffc2fd249e40833d77e/transformed/jetified-play-services-basement-18.2.0/AndroidManifest.xml:22:13-58
+82            android:value="@integer/google_play_services_version" />
+82-->[com.google.android.gms:play-services-basement:18.2.0] /Users/vignrk/.gradle/caches/8.9/transforms/7ecd11e301eadffc2fd249e40833d77e/transformed/jetified-play-services-basement-18.2.0/AndroidManifest.xml:23:13-66
+83
+84        <provider
+84-->[androidx.emoji2:emoji2:1.2.0] /Users/vignrk/.gradle/caches/8.9/transforms/282e6c57b0d15e2bc28c863820e0a656/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+85            android:name="androidx.startup.InitializationProvider"
+85-->[androidx.emoji2:emoji2:1.2.0] /Users/vignrk/.gradle/caches/8.9/transforms/282e6c57b0d15e2bc28c863820e0a656/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+86            android:authorities="com.vignesh.mystoutils.androidx-startup"
+86-->[androidx.emoji2:emoji2:1.2.0] /Users/vignrk/.gradle/caches/8.9/transforms/282e6c57b0d15e2bc28c863820e0a656/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+87            android:exported="false" >
+87-->[androidx.emoji2:emoji2:1.2.0] /Users/vignrk/.gradle/caches/8.9/transforms/282e6c57b0d15e2bc28c863820e0a656/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+88            <meta-data
+88-->[androidx.emoji2:emoji2:1.2.0] /Users/vignrk/.gradle/caches/8.9/transforms/282e6c57b0d15e2bc28c863820e0a656/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+89                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+89-->[androidx.emoji2:emoji2:1.2.0] /Users/vignrk/.gradle/caches/8.9/transforms/282e6c57b0d15e2bc28c863820e0a656/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+90                android:value="androidx.startup" />
+90-->[androidx.emoji2:emoji2:1.2.0] /Users/vignrk/.gradle/caches/8.9/transforms/282e6c57b0d15e2bc28c863820e0a656/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+91            <meta-data
+91-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/vignrk/.gradle/caches/8.9/transforms/a9461419719e75717860d0ee6a8db10a/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+92                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+92-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/vignrk/.gradle/caches/8.9/transforms/a9461419719e75717860d0ee6a8db10a/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+93                android:value="androidx.startup" />
+93-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/vignrk/.gradle/caches/8.9/transforms/a9461419719e75717860d0ee6a8db10a/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+94            <meta-data
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+95                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+96                android:value="androidx.startup" />
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+97        </provider>
+98
+99        <receiver
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+100            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+101            android:directBootAware="false"
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+102            android:enabled="true"
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+103            android:exported="true"
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+104            android:permission="android.permission.DUMP" >
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+105            <intent-filter>
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+106                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+107            </intent-filter>
+108            <intent-filter>
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+109                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+110            </intent-filter>
+111            <intent-filter>
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+112                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+113            </intent-filter>
+114            <intent-filter>
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+115                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/vignrk/.gradle/caches/8.9/transforms/5ecde2a1964c232caeb178da5c075911/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+116            </intent-filter>
+117        </receiver>
+118    </application>
+119
+120</manifest>
