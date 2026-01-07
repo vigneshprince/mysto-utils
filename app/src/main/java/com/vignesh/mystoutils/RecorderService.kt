@@ -68,7 +68,7 @@ class RecorderService : Service() {
         if (ActivityCompat.checkSelfPermission(this, Manifest.permission.CAMERA) != PackageManager.PERMISSION_GRANTED ||
             ActivityCompat.checkSelfPermission(this, Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
             Log.e(TAG, "Permissions missing")
-            stopSelf()
+            stopRecordingService()
             return
         }
 
@@ -83,25 +83,34 @@ class RecorderService : Service() {
                 manager.openCamera(cameraId, object : CameraDevice.StateCallback() {
                     override fun onOpened(camera: CameraDevice) {
                         cameraDevice = camera
-                        setupMediaRecorder(cameraId)
-                        startCaptureSession()
+                        try {
+                            setupMediaRecorder(cameraId)
+                            startCaptureSession()
+                        } catch (e: Exception) {
+                            Log.e(TAG, "Setup failed", e)
+                            stopRecordingService()
+                        }
                     }
 
                     override fun onDisconnected(camera: CameraDevice) {
                         camera.close()
                         cameraDevice = null
+                        stopRecordingService()
                     }
 
                     override fun onError(camera: CameraDevice, error: Int) {
                         camera.close()
                         cameraDevice = null
-                        stopSelf()
+                        stopRecordingService()
                     }
                 }, backgroundHandler)
+            } else {
+                Log.e(TAG, "No camera found")
+                stopRecordingService()
             }
         } catch (e: Exception) {
             Log.e(TAG, "Error opening camera", e)
-            stopSelf()
+            stopRecordingService()
         }
     }
 

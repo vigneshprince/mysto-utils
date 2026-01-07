@@ -84,10 +84,11 @@ class SpyCamFragment : Fragment(R.layout.fragment_spy_cam) {
 
     override fun onResume() {
         super.onResume()
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            requireContext().registerReceiver(receiver, IntentFilter("ACTION_RECORDER_STATUS"), Context.RECEIVER_NOT_EXPORTED)
+        val filter = IntentFilter("ACTION_RECORDER_STATUS")
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            requireContext().registerReceiver(receiver, filter, Context.RECEIVER_EXPORTED)
         } else {
-            requireContext().registerReceiver(receiver, IntentFilter("ACTION_RECORDER_STATUS"))
+            ContextCompat.registerReceiver(requireContext(), receiver, filter, ContextCompat.RECEIVER_EXPORTED)
         }
         
         // ensure we have latest time if service is running
